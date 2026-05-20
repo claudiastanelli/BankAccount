@@ -4,4 +4,7 @@ He desarrollado BankAccount, una aplicación móvil nativa para Android creada c
 
 ## 📺 Demo Interactiva de la Aplicación
 
-[![Ver Video Demo de BankAccount](https://img.shields.io/badge/¡Clic_Aquí_para_Ver_la_Demo!-005AC1?style=for-the-badge&logo=android&logoColor=white)](BankAccount.mp4)
+<video src="https://github.com/user-attachments/assets/7453e3e8-a4ce-4817-8de2-2aa298283684" width="100%" controls preload="metadata" playsinline></video>
+
+
+
